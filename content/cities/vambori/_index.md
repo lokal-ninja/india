@@ -1,6 +1,6 @@
 ---
 title: Vambori
 url: /vambori/
-latitude: 19.33
+latitude: 19.329
 longitude: 74.744
 ---
