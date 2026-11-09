@@ -1,6 +1,6 @@
 ---
-title: Ranchi
+title: ranchi
 url: /ranchi/
-latitude: 23.354
-longitude: 85.333
+latitude: 23.35
+longitude: 85.298
 ---

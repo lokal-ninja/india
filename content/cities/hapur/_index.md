@@ -1,6 +1,6 @@
 ---
 title: hapur
 url: /hapur/
-latitude: 28.728
-longitude: 77.772
+latitude: 28.731
+longitude: 77.774
 ---
