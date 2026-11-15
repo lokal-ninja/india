@@ -1,6 +1,6 @@
 ---
 title: Dadar(East), Mumbai
 url: /dadar-east-mumbai/
-latitude: 19.013
-longitude: 72.845
+latitude: 19.012
+longitude: 72.844
 ---
