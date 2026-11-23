@@ -1,6 +1,6 @@
 ---
 title: Kunnicode
 url: /kunnicode/
-latitude: 9.024
-longitude: 76.847
+latitude: 9.02
+longitude: 76.843
 ---

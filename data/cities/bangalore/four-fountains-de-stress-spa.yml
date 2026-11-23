@@ -2,7 +2,7 @@ id: 4489780938
 type: node
 latitude: 12.89298
 longitude: 77.59557
-postcode: 560076,
+postcode: "560076"
 city: Bangalore
 street: 4A Cross Road,Panduranga Nagar
 housenumber: ""

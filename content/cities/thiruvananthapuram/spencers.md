@@ -1,5 +1,5 @@
 ---
-title: "Spencers"
+title: "Spencer's"
 url: /thiruvananthapuram/spencers/
-shop: supermarket
+shop: convenience
 ---

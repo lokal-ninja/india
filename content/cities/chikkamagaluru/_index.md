@@ -1,6 +1,6 @@
 ---
 title: Chikkamagaluru
 url: /chikkamagaluru/
-latitude: 13.331
-longitude: 75.79
+latitude: 13.332
+longitude: 75.773
 ---

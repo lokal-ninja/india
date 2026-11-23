@@ -1,6 +1,6 @@
 ---
 title: Manimala
 url: /manimala/
-latitude: 9.494
-longitude: 76.75
+latitude: 9.491
+longitude: 76.752
 ---
