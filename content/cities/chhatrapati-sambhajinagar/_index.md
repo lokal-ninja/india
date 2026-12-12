@@ -1,6 +1,6 @@
 ---
 title: Chhatrapati Sambhajinagar
 url: /chhatrapati-sambhajinagar/
-latitude: 19.862
-longitude: 75.377
+latitude: 19.912
+longitude: 75.355
 ---

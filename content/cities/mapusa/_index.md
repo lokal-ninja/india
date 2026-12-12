@@ -1,6 +1,6 @@
 ---
 title: Mapusa
 url: /mapusa/
-latitude: 15.597
-longitude: 73.815
+latitude: 15.59
+longitude: 73.81
 ---

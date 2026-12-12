@@ -2,5 +2,5 @@
 title: Puri
 url: /puri/
 latitude: 19.809
-longitude: 85.822
+longitude: 85.823
 ---

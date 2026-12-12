@@ -1,6 +1,6 @@
 ---
 title: Koppam
 url: /koppam/
-latitude: 10.864
-longitude: 76.186
+latitude: 10.865
+longitude: 76.168
 ---

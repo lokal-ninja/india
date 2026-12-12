@@ -1,6 +1,6 @@
 ---
 title: Sarkara
 url: /sarkara/
-latitude: 8.654
-longitude: 76.788
+latitude: 8.657
+longitude: 76.787
 ---

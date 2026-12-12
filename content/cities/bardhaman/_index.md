@@ -1,6 +1,6 @@
 ---
 title: Bardhaman
 url: /bardhaman/
-latitude: 23.22
-longitude: 87.889
+latitude: 23.241
+longitude: 87.864
 ---

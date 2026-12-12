@@ -1,6 +1,6 @@
 ---
 title: Manacaud
 url: /manacaud/
-latitude: 8.474
-longitude: 76.947
+latitude: 8.476
+longitude: 76.948
 ---

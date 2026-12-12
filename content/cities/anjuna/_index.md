@@ -1,6 +1,6 @@
 ---
 title: Anjuna
 url: /anjuna/
-latitude: 15.585
-longitude: 73.743
+latitude: 15.583
+longitude: 73.744
 ---

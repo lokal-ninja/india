@@ -1,6 +1,6 @@
 ---
-title: bapatla
+title: Bapatla
 url: /bapatla/
-latitude: 15.979
-longitude: 80.378
+latitude: 15.903
+longitude: 80.468
 ---
