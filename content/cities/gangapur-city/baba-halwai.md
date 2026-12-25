@@ -1,5 +1,5 @@
 ---
-title: "Baba halwai"
+title: "Baba Halwai"
 url: /gangapur-city/baba-halwai/
-shop: convenience
+shop: confectionery
 ---

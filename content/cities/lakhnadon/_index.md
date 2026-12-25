@@ -1,6 +1,6 @@
 ---
 title: Lakhnadon
 url: /lakhnadon/
-latitude: 22.601
-longitude: 79.611
+latitude: 22.602
+longitude: 79.602
 ---

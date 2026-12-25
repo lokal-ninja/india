@@ -1,6 +1,6 @@
 ---
-title: BENGALURU
+title: Bengaluru
 url: /bengaluru/
-latitude: 12.912
-longitude: 77.651
+latitude: 12.978
+longitude: 77.576
 ---

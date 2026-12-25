@@ -1,6 +1,6 @@
 ---
-title: dombivli
+title: Dombivli
 url: /dombivli/
-latitude: 19.218
-longitude: 73.085
+latitude: 19.159
+longitude: 73.067
 ---

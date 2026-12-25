@@ -1,6 +1,6 @@
 ---
 title: Udaipurwati
 url: /udaipurwati/
-latitude: 27.73
-longitude: 75.475
+latitude: 27.732
+longitude: 75.47
 ---

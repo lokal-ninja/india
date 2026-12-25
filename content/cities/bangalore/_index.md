@@ -1,6 +1,6 @@
 ---
 title: Bangalore
 url: /bangalore/
-latitude: 12.959
-longitude: 77.638
+latitude: 12.919
+longitude: 77.652
 ---

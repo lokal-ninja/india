@@ -1,6 +1,6 @@
 ---
 title: Tempe
 url: /tempe/
-latitude: 31.658
-longitude: 74.861
+latitude: 31.654
+longitude: 74.851
 ---
